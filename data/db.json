@@ -1,0 +1,864 @@
+{
+  "users": [],
+  "services": [
+    {
+      "id": "srv_1",
+      "title": "Initial Consultation",
+      "description": "One-on-one session with our senior NestJS solutions architect to design your high-throughput cloud booking pipeline.",
+      "duration": 30,
+      "price": 0,
+      "isActive": true,
+      "createdAt": "2026-07-13T05:26:22.014Z"
+    },
+    {
+      "id": "srv_2",
+      "title": "Production System Health Audit",
+      "description": "A comprehensive dive into memory leaks, database query performance, and active connection pool status.",
+      "duration": 60,
+      "price": 150,
+      "isActive": true,
+      "createdAt": "2026-07-13T05:26:22.015Z"
+    },
+    {
+      "id": "srv_3",
+      "title": "Custom NestJS Microservice Blueprint",
+      "description": "Design and skeleton setup for a highly modular NestJS microservice running RabbitMQ or gRPC transports.",
+      "duration": 120,
+      "price": 400,
+      "isActive": true,
+      "createdAt": "2026-07-13T05:26:22.015Z"
+    },
+    {
+      "id": "srv_4",
+      "title": "Database Performance Tuning Session",
+      "description": "Deep indexing analysis and query profiling for PostgreSQL, SQLite or Spanner, ensuring sub-10ms response times.",
+      "duration": 45,
+      "price": 180,
+      "isActive": true,
+      "createdAt": "2026-07-13T05:26:22.015Z"
+    }
+  ],
+  "bookings": [],
+  "logs": [
+    {
+      "id": "log_jknx4ll1i",
+      "timestamp": "2026-07-13T05:48:35.532Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (7ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_zbv30gzj8",
+      "timestamp": "2026-07-13T05:48:35.437Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (4ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_27cy5hh8l",
+      "timestamp": "2026-07-13T05:48:35.433Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_jor34ctah",
+      "timestamp": "2026-07-13T05:48:35.424Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (116ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_9iwawhx6q",
+      "timestamp": "2026-07-13T05:48:35.308Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_cn33bex80",
+      "timestamp": "2026-07-13T05:48:35.221Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (38ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_hgxng8c1w",
+      "timestamp": "2026-07-13T05:48:35.183Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_myyjw1rg5",
+      "timestamp": "2026-07-13T05:48:35.153Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_9zm1nr1jc",
+      "timestamp": "2026-07-13T05:48:35.141Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_lwz7ezfs7",
+      "timestamp": "2026-07-13T05:48:35.139Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_ulgwqnzjm",
+      "timestamp": "2026-07-13T05:48:34.617Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (12ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_zat5h31hn",
+      "timestamp": "2026-07-13T05:48:34.605Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_c42sah5j4",
+      "timestamp": "2026-07-13T05:48:34.507Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_ub7vk9j7b",
+      "timestamp": "2026-07-13T05:48:34.497Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (5ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_tt6mcr2te",
+      "timestamp": "2026-07-13T05:48:34.492Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_gzwfflw4w",
+      "timestamp": "2026-07-13T05:48:34.486Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_wxhznz6jy",
+      "timestamp": "2026-07-13T05:48:34.483Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_ksy70juvf",
+      "timestamp": "2026-07-13T05:48:34.472Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (5ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_l3g8w4sdi",
+      "timestamp": "2026-07-13T05:48:34.359Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_94dt3nfji",
+      "timestamp": "2026-07-13T05:48:34.357Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_6y0er5tif",
+      "timestamp": "2026-07-13T05:48:33.799Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_lx0q3rm24",
+      "timestamp": "2026-07-13T05:48:33.673Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_9x6s67gnj",
+      "timestamp": "2026-07-13T05:48:33.671Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_0yn31v3z5",
+      "timestamp": "2026-07-13T05:48:33.669Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_1rljcw2l6",
+      "timestamp": "2026-07-13T05:48:33.667Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_49htlj4dm",
+      "timestamp": "2026-07-13T05:48:33.568Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_x6frzl814",
+      "timestamp": "2026-07-13T05:48:33.566Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_ts4sssdcm",
+      "timestamp": "2026-07-13T05:48:33.564Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (5ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_033k41flc",
+      "timestamp": "2026-07-13T05:48:33.557Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_zdbdmjutn",
+      "timestamp": "2026-07-13T05:48:33.554Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_2mvh6bygy",
+      "timestamp": "2026-07-13T05:48:33.109Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_0cs4ynpk3",
+      "timestamp": "2026-07-13T05:48:33.106Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (51ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_exmjd2q1o",
+      "timestamp": "2026-07-13T05:48:33.055Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_1w5a1ju0b",
+      "timestamp": "2026-07-13T05:48:33.000Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (83ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_3gv3kczvs",
+      "timestamp": "2026-07-13T05:48:32.917Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_720t99gzo",
+      "timestamp": "2026-07-13T05:48:32.805Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (135ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_2wamqheue",
+      "timestamp": "2026-07-13T05:48:32.670Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_meiomekgs",
+      "timestamp": "2026-07-13T05:48:32.624Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (2ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_vihvns4mu",
+      "timestamp": "2026-07-13T05:48:32.588Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_y56vrcml6",
+      "timestamp": "2026-07-13T05:48:32.587Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_qsiw8i1oy",
+      "timestamp": "2026-07-13T05:48:32.075Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (3ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_chpi5y5re",
+      "timestamp": "2026-07-13T05:48:32.068Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (20ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_7lg20j77z",
+      "timestamp": "2026-07-13T05:48:32.048Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_hyl1xn6ex",
+      "timestamp": "2026-07-13T05:48:32.022Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (81ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_s2omqe8v2",
+      "timestamp": "2026-07-13T05:48:31.941Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_qg5vp5va0",
+      "timestamp": "2026-07-13T05:48:31.901Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (82ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_kuvv9fy2n",
+      "timestamp": "2026-07-13T05:48:31.819Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_be88jz378",
+      "timestamp": "2026-07-13T05:48:31.758Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (2ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_lkrmw3gws",
+      "timestamp": "2026-07-13T05:48:31.753Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (59ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_a1ee9nf25",
+      "timestamp": "2026-07-13T05:48:31.695Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_jbf57nvmk",
+      "timestamp": "2026-07-13T05:48:31.190Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (23ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_6xk4966qt",
+      "timestamp": "2026-07-13T05:48:31.155Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_rjbl46hkz",
+      "timestamp": "2026-07-13T05:48:31.152Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_n6wxsoy2k",
+      "timestamp": "2026-07-13T05:48:31.035Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (8ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_85vl3e9a3",
+      "timestamp": "2026-07-13T05:48:31.028Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_hldqfr0kf",
+      "timestamp": "2026-07-13T05:48:31.024Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_wkfl5vlkm",
+      "timestamp": "2026-07-13T05:48:31.021Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_m7enxmkxw",
+      "timestamp": "2026-07-13T05:48:30.986Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (3ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_l3zw7ef8t",
+      "timestamp": "2026-07-13T05:48:30.887Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_44yzmn0xr",
+      "timestamp": "2026-07-13T05:48:30.884Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_xsfxfwm0j",
+      "timestamp": "2026-07-13T05:48:30.109Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (2ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_oyqzg5o01",
+      "timestamp": "2026-07-13T05:48:30.053Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (132ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_x3pk7h7ba",
+      "timestamp": "2026-07-13T05:48:29.921Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_r0a4r5p44",
+      "timestamp": "2026-07-13T05:48:29.871Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (13ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_f0wcqvngd",
+      "timestamp": "2026-07-13T05:48:29.859Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_478hz8lpy",
+      "timestamp": "2026-07-13T05:48:29.842Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (13ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_17407mllh",
+      "timestamp": "2026-07-13T05:48:29.829Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_ipka4gb62",
+      "timestamp": "2026-07-13T05:48:29.805Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (3ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_gg27ebapl",
+      "timestamp": "2026-07-13T05:48:29.602Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_80sdyx730",
+      "timestamp": "2026-07-13T05:48:29.599Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_mcsom6cxx",
+      "timestamp": "2026-07-13T05:48:28.716Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (6ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_kzt838ki7",
+      "timestamp": "2026-07-13T05:48:28.710Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_2bhi7gn5d",
+      "timestamp": "2026-07-13T05:48:28.239Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_yztzo1szk",
+      "timestamp": "2026-07-13T05:48:28.236Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (10ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_7kost3hm0",
+      "timestamp": "2026-07-13T05:48:28.226Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_egxjszyh3",
+      "timestamp": "2026-07-13T05:48:28.221Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_d5c6muvlo",
+      "timestamp": "2026-07-13T05:48:28.217Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_ihehf8809",
+      "timestamp": "2026-07-13T05:48:28.143Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (2ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_eq01phn0c",
+      "timestamp": "2026-07-13T05:48:28.138Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (14ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_0xonnsazf",
+      "timestamp": "2026-07-13T05:48:28.126Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_r6g9vtod3",
+      "timestamp": "2026-07-13T05:33:15.699Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (29ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_es4ufo95u",
+      "timestamp": "2026-07-13T05:33:15.670Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_x6mtv0ofg",
+      "timestamp": "2026-07-13T05:33:15.641Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_hfsvuj4rw",
+      "timestamp": "2026-07-13T05:33:15.637Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_osuum8rwx",
+      "timestamp": "2026-07-13T05:33:15.635Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_3cb3lm2vd",
+      "timestamp": "2026-07-13T05:33:15.608Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (3ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_51n0andqb",
+      "timestamp": "2026-07-13T05:33:15.605Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_iba1rvpwm",
+      "timestamp": "2026-07-13T05:33:15.575Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_bad5tkeh1",
+      "timestamp": "2026-07-13T05:33:15.565Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (5ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_qntzdsvnt",
+      "timestamp": "2026-07-13T05:33:15.560Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_syir9tz80",
+      "timestamp": "2026-07-13T05:33:14.749Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (29ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_nm1lqm64g",
+      "timestamp": "2026-07-13T05:33:14.720Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_lmwpjmu2v",
+      "timestamp": "2026-07-13T05:33:14.685Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (9ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_7x1kbksre",
+      "timestamp": "2026-07-13T05:33:14.653Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (27ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_c8ux4ekpf",
+      "timestamp": "2026-07-13T05:33:14.626Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_8ig5g3cix",
+      "timestamp": "2026-07-13T05:33:14.603Z",
+      "type": "API",
+      "details": "HTTP GET /api/services?page=1&limit=5&public=true -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services?page=1&limit=5&public=true",
+      "status": 304
+    },
+    {
+      "id": "log_w0mjl2t8h",
+      "timestamp": "2026-07-13T05:33:14.601Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    },
+    {
+      "id": "log_d75smjerz",
+      "timestamp": "2026-07-13T05:33:14.599Z",
+      "type": "API",
+      "details": "HTTP GET /api/logs -> 200 (1ms)",
+      "method": "GET",
+      "url": "/api/logs",
+      "status": 200
+    },
+    {
+      "id": "log_gl9ryubef",
+      "timestamp": "2026-07-13T05:33:14.593Z",
+      "type": "API",
+      "details": "HTTP GET /api/services -> 304 (2ms)",
+      "method": "GET",
+      "url": "/api/services",
+      "status": 304
+    },
+    {
+      "id": "log_fyfmrp6fy",
+      "timestamp": "2026-07-13T05:33:14.591Z",
+      "type": "SQL",
+      "details": "Query all services",
+      "query": "SELECT * FROM services;"
+    }
+  ]
+}

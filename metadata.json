@@ -1,0 +1,6 @@
+{
+  "name": "EN2H Booking Platform",
+  "description": "An interactive full-stack booking platform and REST API workspace representing the NestJS technical assignment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
